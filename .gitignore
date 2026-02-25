@@ -1,0 +1,28 @@
+# Rust / Cargo
+/target/
+**/*.rs.bk
+
+# Anchor
+.anchor/
+test-ledger/
+.surfpool/
+
+# Node / Yarn
+node_modules/
+.yarn/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment & Secrets (CRITICAL)
+.env
+.env.*
+*.json
+!Cargo.toml
+!package.json
+!Anchor.toml
+
+# IDEs
+.idea/
+.vscode/
+.DS_Store
